@@ -178,8 +178,16 @@ pyrightconfig.json
 # env
 *.env
 
-## rest-client
+# rest-client
 *.http
 
 # vscode
 .vscode
+
+# Vector store (Chroma)
+vectorstore/
+**/vectorstore/
+chroma_db/ 
+**/chroma_db/ 
+chroma/ 
+**/chroma/
