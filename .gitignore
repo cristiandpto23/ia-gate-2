@@ -191,3 +191,5 @@ chroma_db/
 **/chroma_db/ 
 chroma/ 
 **/chroma/
+vectorstore_ejemplo/ 
+**/vectorstore_ejemplo/
