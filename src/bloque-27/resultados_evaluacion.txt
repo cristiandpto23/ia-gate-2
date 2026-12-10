@@ -1,0 +1,19 @@
+Fecha: 2026-12-10
+Configuracion: k=3, chunk_size=documento_completo, chunk_overlap=0
+0.33 1.00 ¿Cón cuánta anticipación debo cancelar o reprogramar una cita?
+0.67 1.00 ¿Cuánto cuesta hacerse unas carillas de resina y qué beneficios tienen?
+0.33 1.00 Se me rompió un diente, ¿ustedes peuden repararlo con resina?
+0.33 1.00 ¿Qué especialidades odontológicas atienden en la clínica?
+0.33 1.00 ¿Atienden los sábados o domingos?
+0.33 1.00 ¿Dónde queda la clínica y cuál es el horario de atención?
+0.33 1.00 Necesito una hora a las 14:00, ¿puedo agendar?
+0.33 1.00 Soy paciente nuevo, ¿cuánto cuesta la evaluación y cómo puedo reservar?
+0.33 1.00 Necesito cambiar mi hora de mañana. ¿Con cuánta anticipación debo avisar?
+0.33 1.00 Ya me atendí anteriormente y me derivaron a ortodoncia. ¿Tengo que pagar otra evaluación?
+0.33 1.00 ¿Puedo pagar con tarjeta de crédito y en cuántas cuotas?
+0.33 1.00 Trabajo en Mantos Blancos, ¿tengo algún beneficio para atenderme?
+0.33 1.00 Soy beneficiario de INJUV, ¿tengo descuento en los tratamientos dentales?
+0.33 1.00 Tengo un dolor de muela insoportable y son las 23:00. ¿Cómo puedo conseguir atención?
+0.33 1.00 Me hicieron una limpieza dental y ahora tengo sensibilidad. ¿Es normal y qué debo hacer?
+
+promedio -> precision: 0.356 recall: 1.000
